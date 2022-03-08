@@ -1,12 +1,16 @@
 Welcome to the fiillplayer wiki!
 
 基于ijkplayer 0.8.8开发的音视频播放器，大部分协议都支持。内置了x86与x64的so,下载代码后，可以先用AVD运行测试一下。
-
 可以使用测试的视频URL测试在线播放功能。
 
 http://storage.googleapis.com/exoplayer-test-media-1/mkv/android-screens-lavf-56.36.100-aac-avc-main-1280x720.mkv
+![1](https://user-images.githubusercontent.com/82626662/157185815-66cdbb9f-7841-41db-a070-372b9cc766ce.jpg)
 
-悬浮框支持双指操作。可以设置倍速播放，音轨，旋转等。
+悬浮框支持双指操作。
+![3](https://user-images.githubusercontent.com/82626662/157185844-3cbde1f4-4cf3-4c5c-9d1f-b9f8e8e1499b.JPG)
+
+可以设置倍速播放，音轨，旋转等。
+![2](https://user-images.githubusercontent.com/82626662/157185887-490e8634-036e-4168-9ab3-fcfe7e24c1cb.JPG)
 
 
 可能会改动的类说明：
