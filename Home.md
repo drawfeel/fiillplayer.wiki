@@ -16,10 +16,10 @@ http://storage.googleapis.com/exoplayer-test-media-1/mkv/android-screens-lavf-56
 悬浮框支持双指操作。可以设置倍速播放，音轨，旋转等。
 
 可能会改动的类说明：
-├── activities
-│   ├── AppActivity.java   ---以下3个活动的父类
-│   ├── FileExplorerActivity.java   ---文件浏览活动
-│   ├── PlayActivity.java   ---播放活动
+├── activities 
+│   ├── AppActivity.java   ---以下3个活动的父类 
+│   ├── FileExplorerActivity.java   ---文件浏览活动 
+│   ├── PlayActivity.java   ---播放活动 
 │   ├── RecentMediaActivity.java   ---最近播放活动
 │   └── SettingsActivity.java   ---设置活动
 ├── application
