@@ -8,14 +8,9 @@ http://storage.googleapis.com/exoplayer-test-media-1/mkv/android-screens-lavf-56
 
 悬浮框支持双指操作。可以设置倍速播放，音轨，旋转等。
 
-可能会改动的类说明：
-
-基于ijkplayer 0.8.8开发的音视频播放器，大部分协议都支持。内置了x86与x64的so,下载代码后，可以先用AVD运行测试一下。
-可以使用测试的视频URL测试在线播放功能。
-http://storage.googleapis.com/exoplayer-test-media-1/mkv/android-screens-lavf-56.36.100-aac-avc-main-1280x720.mkv
-悬浮框支持双指操作。可以设置倍速播放，音轨，旋转等。
 
 可能会改动的类说明：
+<pre><code>
 ├── activities
 │   ├── AppActivity.java   ---以下3个活动的父类
 │   ├── FileExplorerActivity.java   ---文件浏览活动
@@ -65,3 +60,4 @@ http://storage.googleapis.com/exoplayer-test-media-1/mkv/android-screens-lavf-56
     ├── TableLayoutBinder.java
     ├── UIHelper.java
     └── ViewQuery.java
+</code></pre>
